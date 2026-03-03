@@ -53,6 +53,7 @@ namespace OOP_Assignment_2
             Console.WriteLine("\n========================================");
             Console.WriteLine("  YOU LOSE! Time is up. Try again.");
             Console.WriteLine("========================================");
+            Console.WriteLine();
             Console.ReadKey();
             RestartLevel();
         }
