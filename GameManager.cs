@@ -36,10 +36,10 @@ namespace OOP_Assignment_2
         // Unlock Advanced Level after collecting 3 keys in Beginner Level
         public void UnlockNextLevel()
         {
-            Console.WriteLine("\n=======================================================");
+            Console.WriteLine("\n========================================");
             Console.WriteLine("  Beginner Level Complete!");
             Console.WriteLine("  You collected 3 keys — Advanced Level is now UNLOCKED!");
-            Console.WriteLine("========================================================");
+            Console.WriteLine("========================================");
             player.CollectedKeys = 0; // reset keys for Advanced Level
             currentLevel = new AdvancedLevel();
             currentLevel.StartLevel();
@@ -53,7 +53,6 @@ namespace OOP_Assignment_2
             Console.WriteLine("\n========================================");
             Console.WriteLine("  YOU LOSE! Time is up. Try again.");
             Console.WriteLine("========================================");
-            Console.WriteLine();
             Console.ReadKey();
             RestartLevel();
         }
@@ -107,6 +106,8 @@ namespace OOP_Assignment_2
 
             // All 3 quizzes answered correctly in this level
             currentLevel.CompleteLevel();
+            TimeSpan elapsed = timer.ElapsedSinceStart;
+            Console.WriteLine("Time used: " + (int)elapsed.TotalMinutes + " min " + elapsed.Seconds + " sec");
 
             if (currentLevel is BeginnerLevel)
             {
@@ -119,6 +120,7 @@ namespace OOP_Assignment_2
                 player.AdvanceLevel();
                 Console.WriteLine("\n========================================");
                 Console.WriteLine("  Congratulations, " + player.PlayerName + "!");
+                Console.WriteLine("  You collected all 6 keys across both levels!");
                 Console.WriteLine("  You have earned a badge and completed the game!");
                 Console.WriteLine("========================================");
             }

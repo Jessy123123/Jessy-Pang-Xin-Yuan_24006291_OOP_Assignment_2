@@ -29,7 +29,7 @@ namespace OOP_Assignment_2
             protected set { isCompleted = value; }
         }
 
-        public List<Quiz> QuizList // renamed property to follow PascalCase convention
+        public List<Quiz> QuizList
         {
             get { return _quizList; }
             protected set { _quizList = value; }
