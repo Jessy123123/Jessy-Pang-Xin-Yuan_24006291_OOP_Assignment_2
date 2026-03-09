@@ -18,15 +18,6 @@ This project focuses on implementing the UML class design using proper C# OOP pr
 
 ---
 
-## Objectives
-
-- Apply encapsulation principles using private fields and public properties
-- Implement class relationships based on UML design
-- Demonstrate object interaction in a structured system
-- Simulate level-based gameplay with timer control
-
----
-
 ## System Structure
 
 The system consists of the following main classes:
